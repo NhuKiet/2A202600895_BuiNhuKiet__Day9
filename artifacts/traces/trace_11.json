@@ -1,0 +1,39 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Đơn hàng 2058 đã được giao thành công và vẫn còn trong thời gian hỗ trợ trả hàng.",
+      "facts": [
+        "Đơn hàng 2058 được giao thành công vào ngày 2026-06-01.",
+        "Thời gian hỗ trợ trả hàng còn đến ngày 2026-06-16.",
+        "Đơn hàng có 2 sản phẩm có thể trả hàng.",
+        "Trạng thái hiện tại của đơn hàng là 'Delivered' và có thể trả hàng ngay bây giờ."
+      ],
+      "missing_fields": [],
+      "not_found_entities": []
+    }
+  },
+  {
+    "node": "policy_worker",
+    "output": {
+      "status": "not_found",
+      "summary": "Chính sách không cung cấp thông tin cụ thể về thời gian trả hàng cho đơn hàng cụ thể như đơn hàng 2058.",
+      "facts": [],
+      "citations": []
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Success\nAnswer: Đơn hàng 2058 còn trong thời gian trả hàng. Đơn hàng này đã được giao thành công vào ngày 01/06/2026 và thời gian hỗ trợ trả hàng còn đến ngày 16/06/2026. Hiện tại đơn hàng có 2 sản phẩm có thể trả hàng và trạng thái đơn hàng là \"Delivered\", nên bạn có thể trả hàng ngay bây giờ.\nEvidence:\n- Policy: Chính sách không cung cấp thông tin cụ thể về thời gian trả hàng cho đơn hàng cụ thể như đơn hàng 2058.\n- Order data: Đơn hàng 2058 được giao thành công vào ngày 2026-06-01, thời gian hỗ trợ trả hàng còn đến ngày 2026-06-16, có 2 sản phẩm có thể trả hàng, trạng thái đơn hàng là \"Delivered\" và có thể trả hàng ngay bây giờ."
+  }
+]

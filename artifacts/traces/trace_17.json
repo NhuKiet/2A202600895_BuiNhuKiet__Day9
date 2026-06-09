@@ -1,0 +1,27 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "not_found",
+      "summary": "Không tìm thấy thông tin voucher cho khách hàng với mã C999.",
+      "facts": [],
+      "missing_fields": [],
+      "not_found_entities": [
+        "voucher của khách hàng C999"
+      ]
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Status: not_found\nMessage: Không tìm thấy thông tin voucher cho khách hàng với mã C999."
+  }
+]

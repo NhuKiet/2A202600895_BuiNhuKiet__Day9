@@ -1,0 +1,46 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Đơn hàng 2058 đã được giao thành công và vẫn còn trong thời gian hỗ trợ trả hàng.",
+      "facts": [
+        "Đơn hàng 2058 được giao vào ngày 2026-06-01.",
+        "Khách hàng có thể trả hàng trong vòng 15 ngày kể từ ngày giao.",
+        "Thời hạn trả hàng cho đơn này là đến ngày 2026-06-16.",
+        "Hiện tại đơn hàng vẫn có thể trả được.",
+        "Có 2 mặt hàng trong đơn đều có thể trả trong vòng 15 ngày."
+      ],
+      "missing_fields": [],
+      "not_found_entities": []
+    }
+  },
+  {
+    "node": "policy_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Khách hàng có thể trả hàng đổi ý trong thời hạn tối đa 15 ngày kể từ khi đơn hàng cập nhật giao hàng thành công đối với đa số ngành hàng thông thường. Thời hạn này có thể ngắn hơn đối với một số loại hàng đặc thù như hàng tiêu dùng nhanh, mỹ phẩm dùng thử, thực phẩm (3 ngày) hoặc hàng tươi sống, hàng có điều kiện bảo quản đặc biệt (24 giờ).",
+      "facts": [
+        "Thời hạn trả hàng đổi ý tối đa 15 ngày kể từ khi đơn cập nhật giao hàng thành công đối với đa số ngành hàng thông thường.",
+        "Thời hạn trả hàng đổi ý tối đa 3 ngày đối với hàng tiêu dùng nhanh, mỹ phẩm dùng thử, thực phẩm hoặc sản phẩm có rủi ro vệ sinh cao.",
+        "Thời hạn trả hàng đổi ý tối đa 24 giờ đối với hàng tươi sống hoặc hàng có điều kiện bảo quản đặc biệt."
+      ],
+      "citations": [
+        "policy_mock_vi.md > 5. Chính sách đổi trả và hoàn tiền > 5.1. Điều kiện chung để gửi yêu cầu"
+      ]
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Success\nAnswer: Khách hàng có thể trả hàng đổi ý cho đơn hàng 2058 trong vòng tối đa 15 ngày kể từ ngày đơn hàng được giao thành công. Cụ thể, đơn hàng 2058 được giao vào ngày 01/06/2026, nên thời hạn trả hàng là đến ngày 16/06/2026. Hiện tại đơn hàng vẫn còn trong thời gian hỗ trợ trả hàng và cả 2 mặt hàng trong đơn đều có thể trả trong khoảng thời gian này.\nEvidence:\n- Policy: Khách hàng có thể trả hàng đổi ý trong thời hạn tối đa 15 ngày kể từ khi đơn hàng cập nhật giao hàng thành công đối với đa số ngành hàng thông thường. Thời hạn này có thể ngắn hơn đối với một số loại hàng đặc thù như hàng tiêu dùng nhanh, mỹ phẩm dùng thử, thực phẩm (3 ngày) hoặc hàng tươi sống, hàng có điều kiện bảo quản đặc biệt (24 giờ).\n- Order data: Đơn hàng 2058 được giao vào ngày 2026-06-01, thời hạn trả hàng là đến ngày 2026-06-16, hiện tại đơn hàng vẫn có thể trả được, và cả 2 mặt hàng trong đơn đều có thể trả trong vòng 15 ngày."
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Đơn hàng 2058 đã được giao thành công.",
+      "facts": [
+        "Trạng thái đơn hàng là 'delivered' (đã giao).",
+        "Đơn hàng được giao bởi đơn vị vận chuyển Giao Hang Nhanh.",
+        "Số theo dõi vận đơn là VN2058450091.",
+        "Đơn hàng được giao vào ngày 01/06/2026 lúc 17:10.",
+        "Đơn hàng vẫn còn trong thời gian hỗ trợ trả hàng và có thể trả lại 2 mặt hàng."
+      ],
+      "missing_fields": [],
+      "not_found_entities": []
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Success\nAnswer: Đơn hàng 2058 đang ở trạng thái \"đã giao\". Đơn hàng này đã được giao thành công bởi đơn vị vận chuyển Giao Hang Nhanh vào ngày 01/06/2026 lúc 17:10. Hiện đơn hàng vẫn còn trong thời gian hỗ trợ trả hàng và có thể trả lại 2 mặt hàng.\nEvidence:\n- Policy: Không có thông tin chính sách đặc biệt liên quan đến trạng thái đơn hàng này.\n- Order data: Trạng thái đơn hàng là 'delivered' (đã giao), giao bởi Giao Hang Nhanh, số theo dõi VN2058450091, giao ngày 01/06/2026 lúc 17:10, còn trong thời gian hỗ trợ trả hàng với khả năng trả lại 2 mặt hàng."
+  }
+]

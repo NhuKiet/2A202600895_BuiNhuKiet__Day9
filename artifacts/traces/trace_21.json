@@ -1,0 +1,45 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Đơn hàng 2058 đã được giao thành công và vẫn còn trong thời gian hỗ trợ trả hàng 15 ngày theo chính sách.",
+      "facts": [
+        "Đơn hàng 2058 được giao thành công vào ngày 2026-06-01.",
+        "Đơn hàng này có thể trả hàng trong vòng 15 ngày kể từ ngày giao.",
+        "Ngày hết hạn trả hàng là 2026-06-16.",
+        "Có 2 sản phẩm trong đơn hàng đều đủ điều kiện trả hàng trong 15 ngày.",
+        "Trạng thái đơn hàng cho biết đơn vẫn còn trong thời gian hỗ trợ trả hàng."
+      ],
+      "missing_fields": [],
+      "not_found_entities": []
+    }
+  },
+  {
+    "node": "policy_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Theo chính sách đổi trả và hoàn tiền, khách hàng có thể gửi yêu cầu trả hàng hoặc hoàn tiền trong vòng tối đa 15 ngày kể từ khi đơn hàng cập nhật trạng thái giao hàng thành công đối với đa số ngành hàng thông thường. Thời hạn này có thể khác nhau tùy loại sản phẩm và có thể được ghi đè bởi dữ liệu sản phẩm hoặc đơn hàng. Do đó, đơn hàng 2058 nếu thuộc ngành hàng thông thường thì sẽ nằm trong cửa sổ trả hàng 15 ngày kể từ khi giao hàng thành công.",
+      "facts": [
+        "Khách hàng có thể gửi yêu cầu trả hàng / hoàn tiền trong tối đa 15 ngày kể từ khi đơn cập nhật giao hàng thành công đối với đa số ngành hàng thông thường.",
+        "Thời hạn trả hàng có thể được ghi đè bởi các trường dữ liệu như return_window_days, returnable, eligible_for_return_until trong dữ liệu sản phẩm hoặc đơn hàng."
+      ],
+      "citations": [
+        "policy_mock_vi.md > 5. Chính sách đổi trả và hoàn tiền > 5.1. Điều kiện chung để gửi yêu cầu"
+      ]
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "1. Success\nAnswer: Đơn hàng 2058 có liên quan trực tiếp đến cửa sổ trả hàng 15 ngày trong chính sách. Đơn hàng này đã được giao thành công vào ngày 2026-06-01 và vẫn còn trong thời gian hỗ trợ trả hàng 15 ngày, tức là đến ngày 2026-06-16. Hai sản phẩm trong đơn đều đủ điều kiện trả hàng trong khoảng thời gian này. Nếu đơn hàng thuộc ngành hàng thông thường, khách hàng có thể gửi yêu cầu trả hàng hoặc hoàn tiền trong vòng 15 ngày kể từ ngày giao hàng thành công, phù hợp với chính sách đổi trả và hoàn tiền.\nEvidence:\n- Policy: Khách hàng có thể gửi yêu cầu trả hàng hoặc hoàn tiền trong tối đa 15 ngày kể từ khi đơn hàng cập nhật trạng thái giao hàng thành công đối với đa số ngành hàng thông thường. Thời hạn này có thể được ghi đè bởi các trường dữ liệu sản phẩm hoặc đơn hàng.\n- Order data: Đơn hàng 2058 được giao thành công ngày 2026-06-01, có thể trả hàng trong vòng 15 ngày đến 2026-06-16, với 2 sản phẩm đủ điều kiện trả hàng trong thời gian này. Trạng thái đơn hàng xác nhận vẫn còn trong thời gian hỗ trợ trả hàng."
+  }
+]

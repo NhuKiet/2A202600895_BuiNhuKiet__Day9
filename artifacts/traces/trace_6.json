@@ -1,0 +1,30 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Khách hàng C001 có 4 đơn hàng với các trạng thái khác nhau, bao gồm đang vận chuyển và đã hoàn tất.",
+      "facts": [
+        "Đơn hàng 1971 đang trong quá trình vận chuyển, dự kiến giao ngày 2026-06-09, tổng giá trị sau giảm giá là 1,118,000 VND.",
+        "Đơn hàng 1901 đã hoàn tất, giao hàng ngày 2026-05-18, tổng giá trị sau giảm giá là 303,427 VND.",
+        "Đơn hàng 2160 đang trong quá trình vận chuyển, dự kiến giao ngày 2026-02-24, tổng giá trị sau giảm giá là 1,092,876 VND.",
+        "Đơn hàng 2259 đã hoàn tất, giao hàng ngày 2026-02-04, tổng giá trị sau giảm giá là 2,161,638 VND."
+      ],
+      "missing_fields": [],
+      "not_found_entities": []
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Success\nAnswer: Khách hàng C001 có 4 đơn hàng với các trạng thái khác nhau, bao gồm đang vận chuyển và đã hoàn tất. Cụ thể:\n- Đơn hàng 1971 đang trong quá trình vận chuyển, dự kiến giao ngày 2026-06-09, tổng giá trị sau giảm giá là 1,118,000 VND.\n- Đơn hàng 1901 đã hoàn tất, giao hàng ngày 2026-05-18, tổng giá trị sau giảm giá là 303,427 VND.\n- Đơn hàng 2160 đang trong quá trình vận chuyển, dự kiến giao ngày 2026-02-24, tổng giá trị sau giảm giá là 1,092,876 VND.\n- Đơn hàng 2259 đã hoàn tất, giao hàng ngày 2026-02-04, tổng giá trị sau giảm giá là 2,161,638 VND.\nEvidence:\n- Policy: Không có chính sách đặc biệt ảnh hưởng đến việc cung cấp danh sách đơn hàng cho khách hàng.\n- Order data: Danh sách 4 đơn hàng của khách hàng C001 với trạng thái và thông tin chi tiết như trên."
+  }
+]

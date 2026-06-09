@@ -1,0 +1,35 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "policy_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Chính sách hoàn trả hàng quy định rằng khách hàng có thể tạo yêu cầu hoàn trả trên ứng dụng, hệ thống sẽ ghi nhận lý do và bằng chứng. Nhà bán hoặc bộ phận vận hành sẽ phản hồi và nếu cần trả hàng, khách sẽ chọn hình thức gửi trả. Hàng trả về được xác nhận trạng thái và sau khi yêu cầu được chấp thuận, tiền hoàn sẽ được trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc tùy theo hỗ trợ của hạ tầng thanh toán. Thời gian nhận tiền hoàn phụ thuộc vào cổng thanh toán, ngân hàng phát hành, trạng thái đối soát và việc xác minh chứng từ. Ngoài ra, chỉ những đơn hàng ở trạng thái 'delivered' hoặc 'completed' trong hạn trả hàng mới được xem xét hoàn trả. Khách hàng cũng được khuyến nghị kiểm tra hàng khi nhận để phát hiện lỗi hoặc sai sót kịp thời.",
+      "facts": [
+        "Khách tạo yêu cầu hoàn trả trên ứng dụng, hệ thống ghi nhận lý do và bằng chứng, nhà bán hoặc bộ phận vận hành phản hồi, khách chọn hình thức gửi trả nếu cần.",
+        "Tiền hoàn có thể trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc nếu hỗ trợ.",
+        "Thời gian nhận tiền hoàn phụ thuộc cổng thanh toán, ngân hàng phát hành, trạng thái đối soát và xác minh chứng từ.",
+        "Đơn hàng phải ở trạng thái 'delivered' hoặc 'completed' trong hạn trả hàng mới được hoàn trả.",
+        "Khách hàng nên kiểm tra hàng khi nhận để phát hiện lỗi, vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm."
+      ],
+      "citations": [
+        "policy_mock_vi.md > 5. Chính sách đổi trả và hoàn tiền > 5.5. Trình tự xử lý yêu cầu",
+        "policy_mock_vi.md > 5. Chính sách đổi trả và hoàn tiền > 5.9. Hoàn tiền",
+        "policy_mock_vi.md > 5. Chính sách đổi trả và hoàn tiền > 5.10. Quan hệ giữa trạng thái đơn hàng và quyền trả hàng",
+        "policy_mock_vi.md > 4. Chính sách giao hàng > 4.6. Kiểm hàng khi nhận"
+      ]
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Success\nAnswer: Chính sách hoàn trả hàng quy định khách hàng có thể tạo yêu cầu hoàn trả trên ứng dụng, hệ thống sẽ ghi nhận lý do và bằng chứng. Nhà bán hoặc bộ phận vận hành sẽ phản hồi và nếu cần trả hàng, khách sẽ chọn hình thức gửi trả. Hàng trả về được xác nhận trạng thái và sau khi yêu cầu được chấp thuận, tiền hoàn sẽ được trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc tùy theo hỗ trợ của hạ tầng thanh toán. Thời gian nhận tiền hoàn phụ thuộc vào cổng thanh toán, ngân hàng phát hành, trạng thái đối soát và việc xác minh chứng từ. Chỉ những đơn hàng ở trạng thái \"delivered\" hoặc \"completed\" trong hạn trả hàng mới được xem xét hoàn trả. Khách hàng cũng được khuyến nghị kiểm tra hàng khi nhận để phát hiện lỗi hoặc sai sót kịp thời như lỗi, vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm.\nEvidence:\n- Policy: Khách tạo yêu cầu hoàn trả trên ứng dụng, hệ thống ghi nhận lý do và bằng chứng, nhà bán hoặc bộ phận vận hành phản hồi, khách chọn hình thức gửi trả nếu cần. Tiền hoàn có thể trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc nếu hỗ trợ. Thời gian nhận tiền hoàn phụ thuộc cổng thanh toán, ngân hàng phát hành, trạng thái đối soát và xác minh chứng từ. Đơn hàng phải ở trạng thái \"delivered\" hoặc \"completed\" trong hạn trả hàng mới được hoàn trả. Khách hàng nên kiểm tra hàng khi nhận để phát hiện lỗi, vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm.\n- Order data: Không có dữ liệu đơn hàng cụ thể được cung cấp."
+  }
+]

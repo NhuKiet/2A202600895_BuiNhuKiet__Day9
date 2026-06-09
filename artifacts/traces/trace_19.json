@@ -1,0 +1,30 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "policy_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Phương thức giao nhanh có thể bị chuyển sang giao tiêu chuẩn trong các trường hợp sau: shop bàn giao hàng chậm, sản phẩm vượt ngưỡng kích thước hoặc khối lượng cho phép, hoặc phát sinh rủi ro vận hành từ đơn vị vận chuyển.",
+      "facts": [
+        "Các đơn giao nhanh có thể bị chuyển sang giao tiêu chuẩn nếu shop bàn giao hàng chậm.",
+        "Các đơn giao nhanh có thể bị chuyển sang giao tiêu chuẩn nếu sản phẩm vượt ngưỡng kích thước hoặc khối lượng cho phép.",
+        "Các đơn giao nhanh có thể bị chuyển sang giao tiêu chuẩn nếu phát sinh rủi ro vận hành từ đơn vị vận chuyển."
+      ],
+      "citations": [
+        "4. Chính sách giao hàng > 4.4. Giao hàng nhanh và giao ưu tiên"
+      ]
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "1. Success\nAnswer: Phương thức giao nhanh có thể bị chuyển sang giao tiêu chuẩn trong các trường hợp sau: khi shop bàn giao hàng chậm, khi sản phẩm vượt ngưỡng kích thước hoặc khối lượng cho phép, hoặc khi phát sinh rủi ro vận hành từ đơn vị vận chuyển.\nEvidence:\n- Policy: Phương thức giao nhanh có thể bị chuyển sang giao tiêu chuẩn nếu shop bàn giao hàng chậm, sản phẩm vượt ngưỡng kích thước hoặc khối lượng cho phép, hoặc phát sinh rủi ro vận hành từ đơn vị vận chuyển (theo Chính sách giao hàng mục 4.4).\n- Order data: Không có dữ liệu đơn hàng cụ thể được cung cấp."
+  }
+]

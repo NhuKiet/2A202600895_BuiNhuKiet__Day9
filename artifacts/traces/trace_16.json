@@ -1,0 +1,27 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "not_found",
+      "summary": "Không tìm thấy đơn hàng với mã 9999.",
+      "facts": [],
+      "missing_fields": [],
+      "not_found_entities": [
+        "order 9999"
+      ]
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Status: not_found\nMessage: Không tìm thấy đơn hàng với mã 9999. Vui lòng kiểm tra lại mã đơn hàng hoặc cung cấp thông tin khác để hỗ trợ."
+  }
+]

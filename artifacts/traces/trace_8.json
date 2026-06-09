@@ -1,0 +1,29 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Khách hàng C001 thuộc hạng Gold và còn quota voucher sử dụng trong tháng là 6.",
+      "facts": [
+        "Khách hàng C001 có hạng Gold.",
+        "Khách hàng C001 còn quota voucher sử dụng trong tháng là 6.",
+        "Khách hàng C001 có 1 voucher sinh nhật còn hiệu lực với 1 lần sử dụng còn lại."
+      ],
+      "missing_fields": [],
+      "not_found_entities": []
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Success\nAnswer: Khách hàng C001 thuộc hạng Gold và còn quota voucher sử dụng trong tháng là 6.\nEvidence:\n- Policy: Không có thông tin chính sách cụ thể được cung cấp.\n- Order data: Khách hàng C001 có hạng Gold, còn quota voucher sử dụng trong tháng là 6, và có 1 voucher sinh nhật còn hiệu lực với 1 lần sử dụng còn lại."
+  }
+]

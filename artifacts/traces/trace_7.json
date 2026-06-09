@@ -1,0 +1,31 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Khách hàng C001 còn 1 mã voucher có thể sử dụng.",
+      "facts": [
+        "Mã voucher còn dùng được là C001-BDAY-0626.",
+        "Voucher này là voucher sinh nhật, giảm giá cố định 50,000 VND.",
+        "Điều kiện áp dụng là đơn hàng tối thiểu 399,000 VND.",
+        "Voucher có thể dùng cùng với voucher shop và voucher vận chuyển.",
+        "Voucher còn hiệu lực đến hết ngày 30/06/2026 và còn 1 lần sử dụng."
+      ],
+      "missing_fields": [],
+      "not_found_entities": []
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Success\nAnswer: Khách hàng C001 còn 1 mã voucher có thể sử dụng là mã C001-BDAY-0626. Đây là voucher sinh nhật, giảm giá cố định 50,000 VND, áp dụng cho đơn hàng tối thiểu 399,000 VND. Voucher này có thể dùng cùng với voucher shop và voucher vận chuyển, còn hiệu lực đến hết ngày 30/06/2026 và còn 1 lần sử dụng.\nEvidence:\n- Policy: Không có thông tin chính sách bổ sung.\n- Order data: Mã voucher còn dùng được là C001-BDAY-0626, giảm giá 50,000 VND, điều kiện đơn hàng tối thiểu 399,000 VND, có thể kết hợp với voucher shop và vận chuyển, hiệu lực đến 30/06/2026, còn 1 lần sử dụng."
+  }
+]

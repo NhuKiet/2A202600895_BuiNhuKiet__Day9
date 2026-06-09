@@ -1,0 +1,31 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "policy_worker",
+    "output": {
+      "status": "not_found",
+      "summary": "Chính sách không nêu rõ thời gian cụ thể cho giao hàng tiêu chuẩn.",
+      "facts": [
+        "VinShop Demo hỗ trợ hình thức giao hàng tiêu chuẩn toàn quốc nhưng không nêu rõ thời gian cụ thể.",
+        "Các phương thức giao hàng được hiển thị dựa trên địa chỉ nhận hàng, kích thước, khối lượng, điều kiện đóng gói và đặc thù sản phẩm.",
+        "Chính sách có quy định về giao nhanh và giao ưu tiên nhưng không đề cập thời gian giao hàng tiêu chuẩn."
+      ],
+      "citations": [
+        "4. Chính sách giao hàng > 4.1. Phương thức giao hàng",
+        "4. Chính sách giao hàng > 4.4. Giao hàng nhanh và giao ưu tiên"
+      ]
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "3. Not found\nMessage: Chính sách của VinShop Demo không nêu rõ thời gian cụ thể cho giao hàng tiêu chuẩn. Các phương thức giao hàng được lựa chọn dựa trên nhiều yếu tố như địa chỉ nhận hàng, kích thước, khối lượng, điều kiện đóng gói và đặc thù sản phẩm, nhưng không có thông tin cụ thể về thời gian giao hàng tiêu chuẩn."
+  }
+]

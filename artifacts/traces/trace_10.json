@@ -1,0 +1,50 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Đơn hàng 1971 hiện đang trong trạng thái vận chuyển và chưa được giao. Đơn hàng không thể hoàn trả ngay lúc này vì chưa được giao và chưa hết hạn hoàn trả.",
+      "facts": [
+        "Đơn hàng 1971 đang trong trạng thái 'in_transit' (đang vận chuyển).",
+        "Đơn hàng chưa được giao (delivered_at là null).",
+        "Đơn hàng không thể hoàn trả ngay (can_return_now là false).",
+        "Có 1 mặt hàng trong đơn hàng có thể hoàn trả nhưng chưa đến thời hạn hoàn trả (returnable_items_count là 1).",
+        "Thời gian hoàn trả cho mặt hàng là 15 ngày kể từ khi nhận hàng."
+      ],
+      "missing_fields": [],
+      "not_found_entities": []
+    }
+  },
+  {
+    "node": "policy_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Đơn hàng có thể được hoàn trả nếu đáp ứng các điều kiện về trạng thái đơn hàng và thời hạn trả hàng. Cụ thể, đơn hàng phải ở trạng thái 'delivered' hoặc 'completed' còn trong hạn trả hàng (không vượt quá thời gian quy định như 15 ngày kể từ khi giao hàng thành công đối với đa số ngành hàng). Đơn chưa giao thành công thường không thể bắt đầu quy trình trả hàng. Thời hạn trả hàng có thể khác nhau tùy loại sản phẩm (ví dụ: 15 ngày cho đa số sản phẩm, 3 ngày cho hàng tiêu dùng nhanh, mỹ phẩm dùng thử, thực phẩm, và 24 giờ cho hàng tươi sống hoặc có điều kiện bảo quản đặc biệt).",
+      "facts": [
+        "Đơn chưa giao thành công thường chưa thể bắt đầu quy trình trả hàng.",
+        "Đơn trạng thái 'delivered' hoặc 'completed' còn trong hạn trả hàng mới được tính là có thể trả hàng.",
+        "Thời hạn trả hàng mặc định là tối đa 15 ngày kể từ khi đơn cập nhật giao hàng thành công đối với đa số ngành hàng.",
+        "Thời hạn trả hàng có thể là 3 ngày hoặc 24 giờ tùy loại sản phẩm.",
+        "Tiền hoàn có thể được trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc."
+      ],
+      "citations": [
+        "5. Chính sách đổi trả và hoàn tiền > 5.10. Quan hệ giữa trạng thái đơn hàng và quyền trả hàng",
+        "5. Chính sách đổi trả và hoàn tiền > 5.1. Điều kiện chung để gửi yêu cầu",
+        "5. Chính sách đổi trả và hoàn tiền > 5.9. Hoàn tiền"
+      ]
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Answer: Đơn hàng 1971 hiện đang trong trạng thái vận chuyển (in_transit) và chưa được giao, do đó đơn hàng này chưa thể được hoàn trả ngay lúc này. Theo chính sách, đơn hàng chỉ có thể hoàn trả khi ở trạng thái \"delivered\" hoặc \"completed\" và còn trong thời hạn trả hàng (thường là 15 ngày kể từ khi giao hàng thành công). Vì đơn hàng 1971 chưa được giao nên chưa đủ điều kiện để bắt đầu quy trình trả hàng.\n\nEvidence:\n- Policy: Đơn hàng có thể được hoàn trả nếu ở trạng thái \"delivered\" hoặc \"completed\" và trong hạn trả hàng (thường là 15 ngày kể từ khi giao hàng thành công). Đơn chưa giao thành công thường không thể bắt đầu quy trình trả hàng.\n- Order data: Đơn hàng 1971 đang trong trạng thái \"in_transit\" (đang vận chuyển), chưa được giao (delivered_at là null), và không thể hoàn trả ngay (can_return_now là false). Có 1 mặt hàng có thể hoàn trả nhưng chưa đến thời hạn hoàn trả."
+  }
+]

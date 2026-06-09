@@ -1,0 +1,33 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Khách hàng C014 có nhiều đơn hàng gần đây với các trạng thái khác nhau như đã giao, đã đóng gói, đang vận chuyển và hoàn tất.",
+      "facts": [
+        "Đơn hàng 2058 đã được giao thành công vào ngày 01-06-2026, gồm tai nghe Bluetooth AirBeat S5 và sạc nhanh 65W NovaCharge.",
+        "Đơn hàng 2230 đang ở trạng thái đã đóng gói, chờ bàn giao cho đơn vị vận chuyển, gồm giày sneaker StreetGo.",
+        "Đơn hàng 2218 cũng đã đóng gói và chờ bàn giao, gồm bộ hộp đựng thực phẩm LockFresh 10 món.",
+        "Đơn hàng 2212 đang trong quá trình vận chuyển, gồm serum phục hồi da DermaGlow 30ml và mã quà tặng học trực tuyến SkillPass.",
+        "Đơn hàng 1914 đã hoàn tất, gồm bình nước thể thao ActiveFlow 1L và hộp trái cây cắt sẵn FreshBox.",
+        "Đơn hàng 2141 đã giao thành công, gồm sạc nhanh 65W NovaCharge, sổ tay học tập FocusGrid và bộ hộp đựng thực phẩm LockFresh 10 món.",
+        "Đơn hàng 2132 đang trong quá trình vận chuyển, gồm sổ tay học tập FocusGrid."
+      ],
+      "missing_fields": [],
+      "not_found_entities": []
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Success\nAnswer: Khách hàng C014 có nhiều đơn hàng gần đây với các trạng thái khác nhau như đã giao, đã đóng gói, đang vận chuyển và hoàn tất. Cụ thể:\n- Đơn hàng 2058 đã giao thành công vào ngày 01-06-2026, gồm tai nghe Bluetooth AirBeat S5 và sạc nhanh 65W NovaCharge.\n- Đơn hàng 2230 đang ở trạng thái đã đóng gói, chờ bàn giao cho đơn vị vận chuyển, gồm giày sneaker StreetGo.\n- Đơn hàng 2218 cũng đã đóng gói và chờ bàn giao, gồm bộ hộp đựng thực phẩm LockFresh 10 món.\n- Đơn hàng 2212 đang trong quá trình vận chuyển, gồm serum phục hồi da DermaGlow 30ml và mã quà tặng học trực tuyến SkillPass.\n- Đơn hàng 1914 đã hoàn tất, gồm bình nước thể thao ActiveFlow 1L và hộp trái cây cắt sẵn FreshBox.\n- Đơn hàng 2141 đã giao thành công, gồm sạc nhanh 65W NovaCharge, sổ tay học tập FocusGrid và bộ hộp đựng thực phẩm LockFresh 10 món.\n- Đơn hàng 2132 đang trong quá trình vận chuyển, gồm sổ tay học tập FocusGrid.\nEvidence:\n- Policy: Không có chính sách đặc biệt liên quan đến câu hỏi này.\n- Order data: Danh sách các đơn hàng gần đây của khách hàng C014 với trạng thái và sản phẩm chi tiết như trên."
+  }
+]

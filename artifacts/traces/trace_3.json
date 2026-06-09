@@ -1,0 +1,31 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "policy_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Khi đơn hàng bị hủy, voucher có thể được hoàn lại nếu thỏa các điều kiện như voucher còn hiệu lực, chưa vượt giới hạn sử dụng, toàn bộ đơn hoặc phần sử dụng chung voucher đã bị hủy, và voucher không thuộc nhóm chiến dịch bị loại trừ. Một số trường hợp voucher thường không được hoàn lại như voucher số lượng giới hạn đã hết lượt, voucher livestream hết hiệu lực, voucher video/flash campaign hết lượt sử dụng, hoặc voucher phát hành cho sự kiện đặc biệt có quy định không hoàn. Ngoài ra, khi yêu cầu trả hàng/hoàn tiền được chấp nhận, voucher đã dùng có thể được hoàn lại, cấp lại hoặc không hoàn lại tùy điều kiện chiến dịch, có thể cấp mã bù riêng thay vì hoàn đúng voucher cũ, và một số voucher chỉ được hoàn khi hoàn tiền toàn phần.",
+      "facts": [
+        "Voucher có thể được hoàn lại khi đơn bị hủy nếu còn hiệu lực, chưa vượt giới hạn sử dụng, toàn bộ đơn hoặc phần sử dụng chung voucher đã bị hủy, và không thuộc nhóm chiến dịch bị loại trừ.",
+        "Một số voucher không được hoàn lại như voucher số lượng giới hạn đã hết lượt, voucher livestream hết hiệu lực, voucher video/flash campaign hết lượt sử dụng, hoặc voucher sự kiện đặc biệt có quy định không hoàn.",
+        "Khi trả hàng/hoàn tiền được chấp nhận, voucher đã dùng có thể được hoàn lại, cấp lại hoặc không hoàn lại tùy điều kiện chiến dịch."
+      ],
+      "citations": [
+        "policy_mock_vi.md > 6. Chính sách voucher và khuyến mãi > 6.5. Hoàn lại voucher khi đơn bị hủy",
+        "policy_mock_vi.md > 6. Chính sách voucher và khuyến mãi > 6.6. Voucher sau trả hàng / hoàn tiền"
+      ]
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "1. Success\nAnswer: Voucher có thể được hoàn lại khi hủy đơn nếu thỏa mãn các điều kiện như voucher còn hiệu lực, chưa vượt giới hạn sử dụng, toàn bộ đơn hoặc phần sử dụng chung voucher đã bị hủy, và voucher không thuộc nhóm chiến dịch bị loại trừ. Tuy nhiên, một số loại voucher như voucher số lượng giới hạn đã hết lượt, voucher livestream hết hiệu lực, voucher video/flash campaign hết lượt sử dụng, hoặc voucher phát hành cho sự kiện đặc biệt có quy định không hoàn thì sẽ không được hoàn lại. Ngoài ra, khi yêu cầu trả hàng hoặc hoàn tiền được chấp nhận, voucher đã dùng có thể được hoàn lại, cấp lại hoặc không hoàn lại tùy theo điều kiện của từng chiến dịch, có thể được cấp mã bù riêng thay vì hoàn đúng voucher cũ, và một số voucher chỉ được hoàn khi hoàn tiền toàn phần.\nEvidence:\n- Policy: Khi đơn hàng bị hủy, voucher có thể được hoàn lại nếu còn hiệu lực, chưa vượt giới hạn sử dụng, toàn bộ đơn hoặc phần sử dụng chung voucher đã bị hủy, và voucher không thuộc nhóm chiến dịch bị loại trừ. Một số voucher không được hoàn lại như voucher số lượng giới hạn đã hết lượt, voucher livestream hết hiệu lực, voucher video/flash campaign hết lượt sử dụng, hoặc voucher sự kiện đặc biệt có quy định không hoàn. Khi trả hàng/hoàn tiền được chấp nhận, voucher đã dùng có thể được hoàn lại, cấp lại hoặc không hoàn lại tùy điều kiện chiến dịch.\n- Order data: Không có dữ liệu đơn hàng cụ thể được cung cấp."
+  }
+]

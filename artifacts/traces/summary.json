@@ -1,0 +1,244 @@
+[
+  {
+    "question": "Chính sách hoàn trả hàng ra sao?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    },
+    "final_answer": "Success\nAnswer: Chính sách hoàn trả hàng quy định khách hàng có thể tạo yêu cầu hoàn trả trên ứng dụng, hệ thống sẽ ghi nhận lý do và bằng chứng. Nhà bán hoặc bộ phận vận hành sẽ phản hồi và nếu cần trả hàng, khách sẽ chọn hình thức gửi trả. Hàng trả về được xác nhận trạng thái và sau khi yêu cầu được chấp thuận, tiền hoàn sẽ được trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc tùy theo hỗ trợ của hạ tầng thanh toán. Thời gian nhận tiền hoàn phụ thuộc vào cổng thanh toán, ngân hàng phát hành, trạng thái đối soát và việc xác minh chứng từ. Chỉ những đơn hàng ở trạng thái \"delivered\" hoặc \"completed\" trong hạn trả hàng mới được xem xét hoàn trả. Khách hàng cũng được khuyến nghị kiểm tra hàng khi nhận để phát hiện lỗi hoặc sai sót kịp thời như lỗi, vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm.\nEvidence:\n- Policy: Khách tạo yêu cầu hoàn trả trên ứng dụng, hệ thống ghi nhận lý do và bằng chứng, nhà bán hoặc bộ phận vận hành phản hồi, khách chọn hình thức gửi trả nếu cần. Tiền hoàn có thể trả về ví nội bộ, tài khoản ngân hàng, thẻ thanh toán hoặc phương thức thanh toán gốc nếu hỗ trợ. Thời gian nhận tiền hoàn phụ thuộc cổng thanh toán, ngân hàng phát hành, trạng thái đối soát và xác minh chứng từ. Đơn hàng phải ở trạng thái \"delivered\" hoặc \"completed\" trong hạn trả hàng mới được hoàn trả. Khách hàng nên kiểm tra hàng khi nhận để phát hiện lỗi, vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm.\n- Order data: Không có dữ liệu đơn hàng cụ thể được cung cấp."
+  },
+  {
+    "question": "Giao hàng tiêu chuẩn thường mất bao lâu?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    },
+    "final_answer": "3. Not found\nMessage: Chính sách của VinShop Demo không nêu rõ thời gian cụ thể cho giao hàng tiêu chuẩn. Các phương thức giao hàng được lựa chọn dựa trên nhiều yếu tố như địa chỉ nhận hàng, kích thước, khối lượng, điều kiện đóng gói và đặc thù sản phẩm, nhưng không có thông tin cụ thể về thời gian giao hàng tiêu chuẩn."
+  },
+  {
+    "question": "Khách có được kiểm hàng khi nhận không?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    },
+    "final_answer": "1. Success\nAnswer: Khách hàng được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận. Khách hàng nên kiểm tra tình trạng thùng hàng khi nhận, đặc biệt nên quay video mở kiện đối với sản phẩm có giá trị cao. Nếu phát hiện hàng bị vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm, khách hàng cần báo ngay trên ứng dụng. Tuy nhiên, việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài không thuộc phạm vi kiểm hàng tại chỗ.\nEvidence:\n- Policy: Khách hàng được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận; khuyến nghị kiểm tra tình trạng thùng hàng; quay video mở kiện với sản phẩm giá trị cao; báo ngay nếu phát hiện lỗi; không được dùng thử sâu hay lắp đặt tại chỗ (Chính sách giao hàng > 4.6. Kiểm hàng khi nhận).\n- Order data: Không có dữ liệu cụ thể từ đơn hàng."
+  },
+  {
+    "question": "Voucher có được hoàn lại khi hủy đơn không?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    },
+    "final_answer": "1. Success\nAnswer: Voucher có thể được hoàn lại khi hủy đơn nếu thỏa mãn các điều kiện như voucher còn hiệu lực, chưa vượt giới hạn sử dụng, toàn bộ đơn hoặc phần sử dụng chung voucher đã bị hủy, và voucher không thuộc nhóm chiến dịch bị loại trừ. Tuy nhiên, một số loại voucher như voucher số lượng giới hạn đã hết lượt, voucher livestream hết hiệu lực, voucher video/flash campaign hết lượt sử dụng, hoặc voucher phát hành cho sự kiện đặc biệt có quy định không hoàn thì sẽ không được hoàn lại. Ngoài ra, khi yêu cầu trả hàng hoặc hoàn tiền được chấp nhận, voucher đã dùng có thể được hoàn lại, cấp lại hoặc không hoàn lại tùy theo điều kiện của từng chiến dịch, có thể được cấp mã bù riêng thay vì hoàn đúng voucher cũ, và một số voucher chỉ được hoàn khi hoàn tiền toàn phần.\nEvidence:\n- Policy: Khi đơn hàng bị hủy, voucher có thể được hoàn lại nếu còn hiệu lực, chưa vượt giới hạn sử dụng, toàn bộ đơn hoặc phần sử dụng chung voucher đã bị hủy, và voucher không thuộc nhóm chiến dịch bị loại trừ. Một số voucher không được hoàn lại như voucher số lượng giới hạn đã hết lượt, voucher livestream hết hiệu lực, voucher video/flash campaign hết lượt sử dụng, hoặc voucher sự kiện đặc biệt có quy định không hoàn. Khi trả hàng/hoàn tiền được chấp nhận, voucher đã dùng có thể được hoàn lại, cấp lại hoặc không hoàn lại tùy điều kiện chiến dịch.\n- Order data: Không có dữ liệu đơn hàng cụ thể được cung cấp."
+  },
+  {
+    "question": "Các trường hợp nào thường không hỗ trợ trả hàng?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    },
+    "final_answer": "Success\nAnswer: Các trường hợp thường không hỗ trợ trả hàng bao gồm: đơn hàng chưa giao thành công (chưa thể bắt đầu quy trình trả hàng), đơn hàng đang trong trạng thái vận chuyển (in_transit) chỉ có thể hỗ trợ hủy hoặc từ chối nhận trong một số trường hợp nhưng không được xem là đã trả hàng. Ngoài ra, khách hàng chỉ được kiểm tra ngoại quan gói hàng khi nhận, không được dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài để trả hàng. Những trường hợp này không thuộc phạm vi hỗ trợ trả hàng.\nEvidence:\n- Policy: Các trường hợp không hỗ trợ trả hàng gồm đơn chưa giao thành công, đơn đang vận chuyển chỉ hỗ trợ hủy hoặc từ chối nhận nhưng không tính là trả hàng, và giới hạn kiểm tra hàng khi nhận chỉ là ngoại quan gói hàng, không bao gồm dùng thử hay sử dụng lâu dài.\n- Order data: Không có dữ liệu đơn hàng cụ thể được cung cấp."
+  },
+  {
+    "question": "Đơn hàng 1971 bao giờ được giao?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "1. Success\nAnswer: Đơn hàng 1971 đang trong quá trình giao và dự kiến sẽ được giao vào ngày 9 tháng 6 năm 2026.\nEvidence:\n- Policy: Không có chính sách đặc biệt nào ảnh hưởng đến thời gian giao hàng được cung cấp.\n- Order data: Đơn hàng 1971 có trạng thái \"in_transit\" (đang giao), được vận chuyển bởi SPX Express, hiện đang ở trạm giao hàng đích và dự kiến giao vào ngày 9/6/2026."
+  },
+  {
+    "question": "Cho tôi xem danh sách đơn hàng của khách hàng C001",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Success\nAnswer: Khách hàng C001 có 4 đơn hàng với các trạng thái khác nhau, bao gồm đang vận chuyển và đã hoàn tất. Cụ thể:\n- Đơn hàng 1971 đang trong quá trình vận chuyển, dự kiến giao ngày 2026-06-09, tổng giá trị sau giảm giá là 1,118,000 VND.\n- Đơn hàng 1901 đã hoàn tất, giao hàng ngày 2026-05-18, tổng giá trị sau giảm giá là 303,427 VND.\n- Đơn hàng 2160 đang trong quá trình vận chuyển, dự kiến giao ngày 2026-02-24, tổng giá trị sau giảm giá là 1,092,876 VND.\n- Đơn hàng 2259 đã hoàn tất, giao hàng ngày 2026-02-04, tổng giá trị sau giảm giá là 2,161,638 VND.\nEvidence:\n- Policy: Không có chính sách đặc biệt ảnh hưởng đến việc cung cấp danh sách đơn hàng cho khách hàng.\n- Order data: Danh sách 4 đơn hàng của khách hàng C001 với trạng thái và thông tin chi tiết như trên."
+  },
+  {
+    "question": "Voucher của khách hàng C001 còn những mã nào dùng được?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Success\nAnswer: Khách hàng C001 còn 1 mã voucher có thể sử dụng là mã C001-BDAY-0626. Đây là voucher sinh nhật, giảm giá cố định 50,000 VND, áp dụng cho đơn hàng tối thiểu 399,000 VND. Voucher này có thể dùng cùng với voucher shop và voucher vận chuyển, còn hiệu lực đến hết ngày 30/06/2026 và còn 1 lần sử dụng.\nEvidence:\n- Policy: Không có thông tin chính sách bổ sung.\n- Order data: Mã voucher còn dùng được là C001-BDAY-0626, giảm giá 50,000 VND, điều kiện đơn hàng tối thiểu 399,000 VND, có thể kết hợp với voucher shop và vận chuyển, hiệu lực đến 30/06/2026, còn 1 lần sử dụng."
+  },
+  {
+    "question": "Khách hàng C001 thuộc hạng gì và còn quota voucher bao nhiêu?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Success\nAnswer: Khách hàng C001 thuộc hạng Gold và còn quota voucher sử dụng trong tháng là 6.\nEvidence:\n- Policy: Không có thông tin chính sách cụ thể được cung cấp.\n- Order data: Khách hàng C001 có hạng Gold, còn quota voucher sử dụng trong tháng là 6, và có 1 voucher sinh nhật còn hiệu lực với 1 lần sử dụng còn lại."
+  },
+  {
+    "question": "Đơn hàng 2058 đang ở trạng thái nào?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Success\nAnswer: Đơn hàng 2058 đang ở trạng thái \"đã giao\". Đơn hàng này đã được giao thành công bởi đơn vị vận chuyển Giao Hang Nhanh vào ngày 01/06/2026 lúc 17:10. Hiện đơn hàng vẫn còn trong thời gian hỗ trợ trả hàng và có thể trả lại 2 mặt hàng.\nEvidence:\n- Policy: Không có thông tin chính sách đặc biệt liên quan đến trạng thái đơn hàng này.\n- Order data: Trạng thái đơn hàng là 'delivered' (đã giao), giao bởi Giao Hang Nhanh, số theo dõi VN2058450091, giao ngày 01/06/2026 lúc 17:10, còn trong thời gian hỗ trợ trả hàng với khả năng trả lại 2 mặt hàng."
+  },
+  {
+    "question": "Đơn hàng 1971 có được hoàn trả không?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Answer: Đơn hàng 1971 hiện đang trong trạng thái vận chuyển (in_transit) và chưa được giao, do đó đơn hàng này chưa thể được hoàn trả ngay lúc này. Theo chính sách, đơn hàng chỉ có thể hoàn trả khi ở trạng thái \"delivered\" hoặc \"completed\" và còn trong thời hạn trả hàng (thường là 15 ngày kể từ khi giao hàng thành công). Vì đơn hàng 1971 chưa được giao nên chưa đủ điều kiện để bắt đầu quy trình trả hàng.\n\nEvidence:\n- Policy: Đơn hàng có thể được hoàn trả nếu ở trạng thái \"delivered\" hoặc \"completed\" và trong hạn trả hàng (thường là 15 ngày kể từ khi giao hàng thành công). Đơn chưa giao thành công thường không thể bắt đầu quy trình trả hàng.\n- Order data: Đơn hàng 1971 đang trong trạng thái \"in_transit\" (đang vận chuyển), chưa được giao (delivered_at là null), và không thể hoàn trả ngay (can_return_now là false). Có 1 mặt hàng có thể hoàn trả nhưng chưa đến thời hạn hoàn trả."
+  },
+  {
+    "question": "Đơn hàng 2058 còn trong thời gian trả hàng không?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Success\nAnswer: Đơn hàng 2058 còn trong thời gian trả hàng. Đơn hàng này đã được giao thành công vào ngày 01/06/2026 và thời gian hỗ trợ trả hàng còn đến ngày 16/06/2026. Hiện tại đơn hàng có 2 sản phẩm có thể trả hàng và trạng thái đơn hàng là \"Delivered\", nên bạn có thể trả hàng ngay bây giờ.\nEvidence:\n- Policy: Chính sách không cung cấp thông tin cụ thể về thời gian trả hàng cho đơn hàng cụ thể như đơn hàng 2058.\n- Order data: Đơn hàng 2058 được giao thành công vào ngày 2026-06-01, thời gian hỗ trợ trả hàng còn đến ngày 2026-06-16, có 2 sản phẩm có thể trả hàng, trạng thái đơn hàng là \"Delivered\" và có thể trả hàng ngay bây giờ."
+  },
+  {
+    "question": "Đơn hàng 2058 nếu khách đổi ý thì có thể trả trong bao lâu?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Success\nAnswer: Khách hàng có thể trả hàng đổi ý cho đơn hàng 2058 trong vòng tối đa 15 ngày kể từ ngày đơn hàng được giao thành công. Cụ thể, đơn hàng 2058 được giao vào ngày 01/06/2026, nên thời hạn trả hàng là đến ngày 16/06/2026. Hiện tại đơn hàng vẫn còn trong thời gian hỗ trợ trả hàng và cả 2 mặt hàng trong đơn đều có thể trả trong khoảng thời gian này.\nEvidence:\n- Policy: Khách hàng có thể trả hàng đổi ý trong thời hạn tối đa 15 ngày kể từ khi đơn hàng cập nhật giao hàng thành công đối với đa số ngành hàng thông thường. Thời hạn này có thể ngắn hơn đối với một số loại hàng đặc thù như hàng tiêu dùng nhanh, mỹ phẩm dùng thử, thực phẩm (3 ngày) hoặc hàng tươi sống, hàng có điều kiện bảo quản đặc biệt (24 giờ).\n- Order data: Đơn hàng 2058 được giao vào ngày 2026-06-01, thời hạn trả hàng là đến ngày 2026-06-16, hiện tại đơn hàng vẫn có thể trả được, và cả 2 mặt hàng trong đơn đều có thể trả trong vòng 15 ngày."
+  },
+  {
+    "question": "Đơn hàng 1971 đang giao thì nên trả hàng hay từ chối nhận?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Success\nAnswer: Đơn hàng 1971 đang trong quá trình giao và hiện tại không thể trả hàng ngay lúc này. Tuy nhiên, khách hàng được khuyến nghị khi nhận hàng nên kiểm tra tình trạng thùng hàng và có thể quay video mở kiện nếu sản phẩm có giá trị cao. Nếu phát hiện hàng bị vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm, khách hàng nên báo ngay trên ứng dụng để yêu cầu trả hàng hoặc hoàn tiền. Ngoài ra, khách hàng có thể từ chối nhận hàng ngay khi kiểm tra ngoại quan gói hàng nếu phát hiện các vấn đề trên.\n\nEvidence:\n- Policy: Khách hàng được khuyến nghị kiểm tra tình trạng thùng hàng khi nhận và quay video mở kiện đối với sản phẩm giá trị cao. Nếu phát hiện hàng bị vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm, khách hàng nên báo ngay trên ứng dụng để yêu cầu trả hàng hoặc hoàn tiền. Việc trả hàng thường được thực hiện sau khi đơn hàng đã phát sinh vấn đề như giao sai sản phẩm, thiếu hàng, hàng lỗi, vỡ, hư hỏng hoặc không đúng mô tả. Khách hàng có thể từ chối nhận hàng nếu phát hiện các vấn đề trên khi kiểm tra ngoại quan gói hàng trước khi xác nhận nhận.\n- Order data: Đơn hàng 1971 đang trên đường giao, hiện tại ở \"Destination Delivery Station\", dự kiến giao trong ngày 2026-06-09. Đơn hàng có 1 sản phẩm có thể trả hàng trong vòng 15 ngày sau khi nhận, nhưng hiện tại không thể trả hàng ngay (can_return_now: false). Khách hàng có thể lựa chọn từ chối nhận hàng khi đơn hàng được giao."
+  },
+  {
+    "question": "Voucher của tôi còn dùng được không?",
+    "expected": {},
+    "actual_route": {
+      "status": "clarification_needed",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": "Vui lòng cung cấp mã voucher của bạn để tôi kiểm tra."
+    },
+    "final_answer": "Status: clarification_needed\nQuestion: Vui lòng cung cấp mã voucher của bạn để tôi kiểm tra."
+  },
+  {
+    "question": "Đơn hàng của tôi có được hoàn trả không?",
+    "expected": {},
+    "actual_route": {
+      "status": "clarification_needed",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": "Vui lòng cung cấp mã đơn hàng của bạn để tôi có thể kiểm tra chính sách hoàn trả cho đơn hàng đó."
+    },
+    "final_answer": "Status: clarification_needed\nQuestion: Vui lòng cung cấp mã đơn hàng của bạn để tôi có thể kiểm tra chính sách hoàn trả cho đơn hàng đó."
+  },
+  {
+    "question": "Kiểm tra đơn hàng 9999 giúp tôi",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Status: not_found\nMessage: Không tìm thấy đơn hàng với mã 9999. Vui lòng kiểm tra lại mã đơn hàng hoặc cung cấp thông tin khác để hỗ trợ."
+  },
+  {
+    "question": "Cho tôi xem voucher của khách hàng C999",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Status: not_found\nMessage: Không tìm thấy thông tin voucher cho khách hàng với mã C999."
+  },
+  {
+    "question": "Customer C014 có những đơn nào gần đây?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Success\nAnswer: Khách hàng C014 có nhiều đơn hàng gần đây với các trạng thái khác nhau như đã giao, đã đóng gói, đang vận chuyển và hoàn tất. Cụ thể:\n- Đơn hàng 2058 đã giao thành công vào ngày 01-06-2026, gồm tai nghe Bluetooth AirBeat S5 và sạc nhanh 65W NovaCharge.\n- Đơn hàng 2230 đang ở trạng thái đã đóng gói, chờ bàn giao cho đơn vị vận chuyển, gồm giày sneaker StreetGo.\n- Đơn hàng 2218 cũng đã đóng gói và chờ bàn giao, gồm bộ hộp đựng thực phẩm LockFresh 10 món.\n- Đơn hàng 2212 đang trong quá trình vận chuyển, gồm serum phục hồi da DermaGlow 30ml và mã quà tặng học trực tuyến SkillPass.\n- Đơn hàng 1914 đã hoàn tất, gồm bình nước thể thao ActiveFlow 1L và hộp trái cây cắt sẵn FreshBox.\n- Đơn hàng 2141 đã giao thành công, gồm sạc nhanh 65W NovaCharge, sổ tay học tập FocusGrid và bộ hộp đựng thực phẩm LockFresh 10 món.\n- Đơn hàng 2132 đang trong quá trình vận chuyển, gồm sổ tay học tập FocusGrid.\nEvidence:\n- Policy: Không có chính sách đặc biệt liên quan đến câu hỏi này.\n- Order data: Danh sách các đơn hàng gần đây của khách hàng C014 với trạng thái và sản phẩm chi tiết như trên."
+  },
+  {
+    "question": "Phương thức giao nhanh có thể bị chuyển sang giao tiêu chuẩn khi nào?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    },
+    "final_answer": "1. Success\nAnswer: Phương thức giao nhanh có thể bị chuyển sang giao tiêu chuẩn trong các trường hợp sau: khi shop bàn giao hàng chậm, khi sản phẩm vượt ngưỡng kích thước hoặc khối lượng cho phép, hoặc khi phát sinh rủi ro vận hành từ đơn vị vận chuyển.\nEvidence:\n- Policy: Phương thức giao nhanh có thể bị chuyển sang giao tiêu chuẩn nếu shop bàn giao hàng chậm, sản phẩm vượt ngưỡng kích thước hoặc khối lượng cho phép, hoặc phát sinh rủi ro vận hành từ đơn vị vận chuyển (theo Chính sách giao hàng mục 4.4).\n- Order data: Không có dữ liệu đơn hàng cụ thể được cung cấp."
+  },
+  {
+    "question": "Khách hàng C001 tối đa dùng bao nhiêu voucher mỗi tháng?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "Status: clarification_needed\nQuestion: Vui lòng cung cấp hạng khách hàng của C001 hoặc thông tin về trường max_voucher_per_month trong dữ liệu khách hàng để xác định số lượng voucher tối đa mà khách hàng C001 có thể sử dụng mỗi tháng."
+  },
+  {
+    "question": "Đơn hàng 2058 có liên quan gì đến cửa sổ trả hàng 15 ngày trong policy không?",
+    "expected": {},
+    "actual_route": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    },
+    "final_answer": "1. Success\nAnswer: Đơn hàng 2058 có liên quan trực tiếp đến cửa sổ trả hàng 15 ngày trong chính sách. Đơn hàng này đã được giao thành công vào ngày 2026-06-01 và vẫn còn trong thời gian hỗ trợ trả hàng 15 ngày, tức là đến ngày 2026-06-16. Hai sản phẩm trong đơn đều đủ điều kiện trả hàng trong khoảng thời gian này. Nếu đơn hàng thuộc ngành hàng thông thường, khách hàng có thể gửi yêu cầu trả hàng hoặc hoàn tiền trong vòng 15 ngày kể từ ngày giao hàng thành công, phù hợp với chính sách đổi trả và hoàn tiền.\nEvidence:\n- Policy: Khách hàng có thể gửi yêu cầu trả hàng hoặc hoàn tiền trong tối đa 15 ngày kể từ khi đơn hàng cập nhật trạng thái giao hàng thành công đối với đa số ngành hàng thông thường. Thời hạn này có thể được ghi đè bởi các trường dữ liệu sản phẩm hoặc đơn hàng.\n- Order data: Đơn hàng 2058 được giao thành công ngày 2026-06-01, có thể trả hàng trong vòng 15 ngày đến 2026-06-16, với 2 sản phẩm đủ điều kiện trả hàng trong thời gian này. Trạng thái đơn hàng xác nhận vẫn còn trong thời gian hỗ trợ trả hàng."
+  }
+]

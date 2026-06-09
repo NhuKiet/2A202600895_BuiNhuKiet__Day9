@@ -1,0 +1,31 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": false,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "policy_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Các trường hợp thường không hỗ trợ trả hàng bao gồm: đơn hàng chưa giao thành công (chưa thể bắt đầu quy trình trả hàng), đơn hàng đang trong trạng thái vận chuyển (in_transit) chỉ có thể hỗ trợ hủy hoặc từ chối nhận trong một số trường hợp nhưng không được xem là đã trả hàng. Việc kiểm tra hàng khi nhận cũng giới hạn ở việc kiểm tra ngoại quan gói hàng, không bao gồm việc dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài. Những trường hợp này không thuộc phạm vi hỗ trợ trả hàng.",
+      "facts": [
+        "Đơn chưa giao thành công thường chưa thể bắt đầu quy trình trả hàng thông thường.",
+        "Đơn đang in_transit có thể được hỗ trợ hủy hoặc từ chối nhận trong một số trường hợp, nhưng không xem là đã trả hàng.",
+        "Khách hàng chỉ được kiểm tra ngoại quan gói hàng khi nhận, không được dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài để trả hàng."
+      ],
+      "citations": [
+        "policy_mock_vi.md > 5. Chính sách đổi trả và hoàn tiền > 5.10. Quan hệ giữa trạng thái đơn hàng và quyền trả hàng",
+        "policy_mock_vi.md > 4. Chính sách giao hàng > 4.6. Kiểm hàng khi nhận"
+      ]
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Success\nAnswer: Các trường hợp thường không hỗ trợ trả hàng bao gồm: đơn hàng chưa giao thành công (chưa thể bắt đầu quy trình trả hàng), đơn hàng đang trong trạng thái vận chuyển (in_transit) chỉ có thể hỗ trợ hủy hoặc từ chối nhận trong một số trường hợp nhưng không được xem là đã trả hàng. Ngoài ra, khách hàng chỉ được kiểm tra ngoại quan gói hàng khi nhận, không được dùng thử sâu, lắp đặt, kích hoạt hoặc sử dụng lâu dài để trả hàng. Những trường hợp này không thuộc phạm vi hỗ trợ trả hàng.\nEvidence:\n- Policy: Các trường hợp không hỗ trợ trả hàng gồm đơn chưa giao thành công, đơn đang vận chuyển chỉ hỗ trợ hủy hoặc từ chối nhận nhưng không tính là trả hàng, và giới hạn kiểm tra hàng khi nhận chỉ là ngoại quan gói hàng, không bao gồm dùng thử hay sử dụng lâu dài.\n- Order data: Không có dữ liệu đơn hàng cụ thể được cung cấp."
+  }
+]

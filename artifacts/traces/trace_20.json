@@ -1,0 +1,41 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "clarification_needed",
+      "summary": "Cần thêm thông tin về chính sách hoặc quy định về việc sử dụng voucher của khách hàng C001 để trả lời câu hỏi về số lượng voucher tối đa có thể dùng mỗi tháng.",
+      "facts": [],
+      "missing_fields": [
+        "Chính sách hoặc quy định về số lượng voucher tối đa mỗi tháng của khách hàng C001"
+      ],
+      "not_found_entities": []
+    }
+  },
+  {
+    "node": "policy_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Khách hàng C001 có hạn mức sử dụng voucher tối đa mỗi tháng phụ thuộc vào hạng khách hàng của họ. Các hạng khách hàng và số lượng voucher tối đa mỗi tháng được quy định như sau: Standard 6 voucher, Silver 8 voucher, Gold 10 voucher, Platinum 12 voucher, VIP 15 voucher. Trường max_voucher_per_month trong dữ liệu khách hàng sẽ phản ánh hạn mức này.",
+      "facts": [
+        "Hạn mức voucher mỗi tháng theo hạng thành viên: Standard 6, Silver 8, Gold 10, Platinum 12, VIP 15.",
+        "Trường max_voucher_per_month trong dữ liệu khách hàng phản ánh hạn mức này."
+      ],
+      "citations": [
+        "policy_mock_vi.md > 6. Chính sách voucher và khuyến mãi > 6.4. Giới hạn voucher theo hạng khách hàng"
+      ]
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Status: clarification_needed\nQuestion: Vui lòng cung cấp hạng khách hàng của C001 hoặc thông tin về trường max_voucher_per_month trong dữ liệu khách hàng để xác định số lượng voucher tối đa mà khách hàng C001 có thể sử dụng mỗi tháng."
+  }
+]

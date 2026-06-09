@@ -1,0 +1,30 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": false,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Đơn hàng 1971 đang trong quá trình giao và dự kiến sẽ được giao vào ngày 9 tháng 6 năm 2026.",
+      "facts": [
+        "Đơn hàng 1971 có trạng thái 'in_transit' (đang giao).",
+        "Đơn hàng được giao bởi đơn vị vận chuyển SPX Express.",
+        "Đơn hàng dự kiến giao vào ngày 2026-06-09.",
+        "Đơn hàng hiện đang ở 'Destination Delivery Station' (trạm giao hàng đích)."
+      ],
+      "missing_fields": [],
+      "not_found_entities": []
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "1. Success\nAnswer: Đơn hàng 1971 đang trong quá trình giao và dự kiến sẽ được giao vào ngày 9 tháng 6 năm 2026.\nEvidence:\n- Policy: Không có chính sách đặc biệt nào ảnh hưởng đến thời gian giao hàng được cung cấp.\n- Order data: Đơn hàng 1971 có trạng thái \"in_transit\" (đang giao), được vận chuyển bởi SPX Express, hiện đang ở trạm giao hàng đích và dự kiến giao vào ngày 9/6/2026."
+  }
+]

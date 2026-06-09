@@ -1,0 +1,48 @@
+[
+  {
+    "node": "supervisor",
+    "output": {
+      "status": "ok",
+      "needs_policy": true,
+      "needs_data": true,
+      "clarification_question": null
+    }
+  },
+  {
+    "node": "data_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Đơn hàng 1971 đang trong trạng thái giao hàng, dự kiến giao trong ngày 2026-06-09. Đơn hàng có 1 sản phẩm có thể trả hàng nhưng hiện tại không thể trả hàng ngay lúc này.",
+      "facts": [
+        "Đơn hàng 1971 đang trên đường giao, hiện tại ở 'Destination Delivery Station'.",
+        "Dự kiến giao hàng trong ngày 2026-06-09.",
+        "Đơn hàng có 1 sản phẩm có thể trả hàng với thời gian trả hàng trong vòng 15 ngày sau khi nhận.",
+        "Hiện tại đơn hàng không thể trả hàng ngay (can_return_now: false).",
+        "Khách hàng có thể lựa chọn từ chối nhận hàng khi đơn hàng được giao."
+      ],
+      "missing_fields": [],
+      "not_found_entities": []
+    }
+  },
+  {
+    "node": "policy_worker",
+    "output": {
+      "status": "ok",
+      "summary": "Khi đơn hàng đang trong quá trình giao, khách hàng được khuyến nghị kiểm tra tình trạng thùng hàng khi nhận và có thể quay video mở kiện đối với sản phẩm giá trị cao. Nếu phát hiện hàng bị vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm, khách hàng nên báo ngay trên ứng dụng để yêu cầu trả hàng hoặc hoàn tiền. Việc trả hàng thường được thực hiện sau khi đơn hàng đã phát sinh vấn đề như giao sai sản phẩm, thiếu hàng, hàng lỗi, vỡ, hư hỏng hoặc không đúng mô tả. Khách hàng có thể từ chối nhận hàng nếu phát hiện các vấn đề trên khi kiểm tra ngoại quan gói hàng trước khi xác nhận nhận.",
+      "facts": [
+        "Khách hàng được khuyến nghị kiểm tra tình trạng thùng hàng khi nhận và quay video mở kiện đối với sản phẩm giá trị cao.",
+        "Khách hàng nên báo ngay trên ứng dụng nếu phát hiện vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm.",
+        "Yêu cầu trả hàng/hoàn tiền được khởi tạo khi đơn hàng đã phát sinh vấn đề như giao sai sản phẩm, thiếu hàng, hàng lỗi, vỡ, hư hỏng, hàng không đúng mô tả.",
+        "Khách hàng được phép kiểm tra ngoại quan gói hàng trước khi xác nhận nhận và có thể từ chối nhận nếu phát hiện vấn đề."
+      ],
+      "citations": [
+        "4. Chính sách giao hàng > 4.6. Kiểm hàng khi nhận",
+        "3. Thuật ngữ > 3.3. Yêu cầu trả hàng / hoàn tiền"
+      ]
+    }
+  },
+  {
+    "node": "response_worker",
+    "output": "Success\nAnswer: Đơn hàng 1971 đang trong quá trình giao và hiện tại không thể trả hàng ngay lúc này. Tuy nhiên, khách hàng được khuyến nghị khi nhận hàng nên kiểm tra tình trạng thùng hàng và có thể quay video mở kiện nếu sản phẩm có giá trị cao. Nếu phát hiện hàng bị vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm, khách hàng nên báo ngay trên ứng dụng để yêu cầu trả hàng hoặc hoàn tiền. Ngoài ra, khách hàng có thể từ chối nhận hàng ngay khi kiểm tra ngoại quan gói hàng nếu phát hiện các vấn đề trên.\n\nEvidence:\n- Policy: Khách hàng được khuyến nghị kiểm tra tình trạng thùng hàng khi nhận và quay video mở kiện đối với sản phẩm giá trị cao. Nếu phát hiện hàng bị vỡ, móp, thiếu phụ kiện hoặc sai sản phẩm, khách hàng nên báo ngay trên ứng dụng để yêu cầu trả hàng hoặc hoàn tiền. Việc trả hàng thường được thực hiện sau khi đơn hàng đã phát sinh vấn đề như giao sai sản phẩm, thiếu hàng, hàng lỗi, vỡ, hư hỏng hoặc không đúng mô tả. Khách hàng có thể từ chối nhận hàng nếu phát hiện các vấn đề trên khi kiểm tra ngoại quan gói hàng trước khi xác nhận nhận.\n- Order data: Đơn hàng 1971 đang trên đường giao, hiện tại ở \"Destination Delivery Station\", dự kiến giao trong ngày 2026-06-09. Đơn hàng có 1 sản phẩm có thể trả hàng trong vòng 15 ngày sau khi nhận, nhưng hiện tại không thể trả hàng ngay (can_return_now: false). Khách hàng có thể lựa chọn từ chối nhận hàng khi đơn hàng được giao."
+  }
+]
